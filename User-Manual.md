@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 </head>
 <body>
-# Welcome to the Sound-Map-mfvn wiki!
+<h1> Welcome to the Sound-Map-mfvn wiki!</h1>
 
 In this wiki you will learn about the purpose of this project, the layout of the application as it currently stands, and a simple guide to how to use this application.  Let's begin!
 
-##### Table of Contents:
+<h4> Table of Contents </h4>
 
 I.  Purpose <br>
 II. Layout
