@@ -4,8 +4,10 @@ The modern world faces significant challenges like rising sea levels, shifting c
 <h4> Table of Contents </h4>
 
 I.  Home<br>
+<ol>
 <li> Purpose </li>
 <li> TOC </li>
+</ol>
 II. Layout
 <ol>
 <li> Log In </li>
