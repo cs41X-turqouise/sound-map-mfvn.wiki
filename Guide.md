@@ -3,7 +3,7 @@ Guide:
 ## Uploading an Artifact (Patrick)
 ## Viewing an Artifact (Patrick)
 ## Search (Kori)
-## logout (Thomas)
+## Logout (Thomas)
 ## Admin Panel (Ben)
 ### User List
 ### Upload List
