@@ -9,7 +9,7 @@ Guide:
 ### Upload List
 ### Mail
 ## User Profile (Christian)
-[User Profile Diagram](https://github.com/cs41X-turqouise/sound-map-mfvn/files/13533142/User Profile Diagram.pdf)
+[User Profile Diagram](https://github.com/cs41X-turqouise/sound-map-mfvn/files/13533142/UserProfileDiagram.pdf)
 ### 1. Media Player
 This integrated tool enables you to play audio and video files within the platform.
 ### 2. Edit Profile Name
