@@ -9,7 +9,7 @@ Guide:
 ### Upload List
 ### Mail
 ## User Profile
-![ProfileDiagram](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/98424636/be2aa2ca-a478-4f9e-bc41-560112c906e2)
+![ProfileDiagram](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/98424636/9f2b89da-edd0-4540-9324-0f9feadc061a)
 ### 1. Media Player
 This integrated tool enables you to play audio and video files within the platform.
 ### 2. Edit Profile Name
