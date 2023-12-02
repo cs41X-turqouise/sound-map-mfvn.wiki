@@ -1,7 +1,28 @@
 Guide: 
 # The Sound Map (Prestin)
-A Sound Map is a map (shown below) that represents a given environment (the Tidewater region in this case) to allow users or artists to interact with the map by providing visual or audio markers (artifacts) to a set location on the map. The map is made to be interactive and gives the users an ability to preserve the artifacts tagged at a certain location.
+
+### The SoundMap Explained
+A Sound Map is a map that represents a given environment (the Tidewater region in this case) to allow users or artists to interact with the map by providing visual or audio markers (artifacts) to a set location on the map. The map is made to be interactive and gives the users an ability to preserve the artifacts tagged at a certain location.
+
+
 ![image](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/104028649/bbd79973-279d-4967-8407-02917d07e92b)
+
+### What it contains
+This is the home screen when first reaching to the Sound Map. You can see the following information such as:
+
+Latitude and Longitude & Zoom level (top left, under the SoundMap logo)
+
+Increase and decrease zoom buttons (bottom right)
+
+Search button (top left)
+
+The Option to Sign In With Google (top right)
+
+GitHub Link Icon (bottom right)
+
+Bottom center provides the name for the map (and this is clickable to see the About-Page).
+
+But those blue markers shown are artifacts uploaded by other users who are on the site! 
 
 ## Uploading an Artifact (Patrick)
 ## Viewing an Artifact (Patrick)
