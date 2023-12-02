@@ -9,6 +9,6 @@ Guide:
 ### Upload List
 ### Mail
 ## User Profile (Christian)
-[Blank diagram - Page 1.pdf](https://github.com/cs41X-turqouise/sound-map-mfvn/files/13533142/Blank.diagram.-.Page.1.pdf)
+[User Profile Diagram](https://github.com/cs41X-turqouise/sound-map-mfvn/files/13533142/Blank.diagram.-.Page.1.pdf)
 
 ## About Page (Thomas)
