@@ -7,7 +7,8 @@ A Sound Map is a map that represents a given environment (the Tidewater region i
 ### The Map
 
 
-![image](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/104028649/bbd79973-279d-4967-8407-02917d07e92b)
+![image](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/104028649/7c07f4b2-d52f-4634-9fb1-139c7e1d8671)
+
 
 ### What it contains
 This is the home screen when first reaching to the Sound Map. You can see the following information such as:
@@ -23,8 +24,6 @@ Sign In With Google (top right)
 GitHub Link Icon (bottom right)
 
 Bottom center provides the name for the map (and this is clickable to see the About-Page)
-
-However, those markers shown are artifacts uploaded by other users who are on the site! 
 
 ## Uploading an Artifact (Patrick)
 ## Viewing an Artifact (Patrick)
