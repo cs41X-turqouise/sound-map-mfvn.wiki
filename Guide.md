@@ -59,5 +59,3 @@ Your personal navigation area where you can access your inbox, go to the home pa
 A dedicated space for all the content you have bookmarked. 
 ### 12. User Uploads
 This section displays all content you have uploaded, serving as a central repository for managing and reviewing your contributions to the platform.
-
-## About Page (Thomas)
