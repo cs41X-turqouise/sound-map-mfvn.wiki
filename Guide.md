@@ -39,7 +39,7 @@ Button that takes user to the admin panel. This option is only available to thos
 ### Admin Panel Overview
 ![Overview](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/580d2e07-245f-4ab6-9e59-ff0bc6697a2a)
 #### 1. User List Panel
-Click this to view the User List (Described in User Panel subsection)
+Click this to view the User List Panel (Described in User List Panel subsection)
 #### 2. Upload Panel
 Click this to view the Upload Panel (Described in Upload Panel subsection)
 #### 3. Pending Panel
