@@ -30,11 +30,24 @@ Bottom center provides the name for the map (and this is clickable to see the Ab
 ## Search (Kori)
 ## Logout (Thomas)
 ## Admin Panel (Ben)
+### How to Access
 ![Access guide](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/ae488c6b-e4d2-4ef2-b512-85e36762d961)
 #### 1. Admin Icon
 Denotes that the current user is an admin and has admin privileges, such as access to the admin panel.
 #### 2. Admin Panel Access
 Button that takes user to the admin panel. This option is only available to those who have the admin or super admin role.
+### Admin Panel Overview
+![Overview](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/580d2e07-245f-4ab6-9e59-ff0bc6697a2a)
+#### 1. User Panel
+Click this to view the User Panel
+#### 2. Upload Panel
+Click this to view the Upload Panel
+#### 3. Pending Panel
+Click this to view the Pending Panel
+#### 4. Report Panel
+Click this to view the Report Panel
+#### 5. Return Button
+Click the "2023 Sound Map for a Changing Landscape" text button to return to the Map View.
 ### User List
 ### Upload List
 ### Mail
