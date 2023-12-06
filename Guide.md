@@ -38,8 +38,8 @@ Denotes that the current user is an admin and has admin privileges, such as acce
 Button that takes user to the admin panel. This option is only available to those who have the admin or super admin role.
 ### Admin Panel Overview
 ![Overview](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/580d2e07-245f-4ab6-9e59-ff0bc6697a2a)
-#### 1. User Panel
-Click this to view the User Panel (Described in User Panel subsection)
+#### 1. User List Panel
+Click this to view the User List (Described in User Panel subsection)
 #### 2. Upload Panel
 Click this to view the Upload Panel (Described in Upload Panel subsection)
 #### 3. Pending Panel
@@ -49,7 +49,7 @@ Click this to view the Report Panel (Described in Report Panel subsection)
 #### 5. Return Button
 Click the "2023 Sound Map for a Changing Landscape" text button to return to the Map View.
 
-### User Panel
+### User List Panel
 ![User Panel 1](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/617bbb31-ae2b-4134-ad05-ef63def6a1cb)
 #### 1. User List
 A list of all registered users for Sound Map for a Changing Landscape. Lists their avatar, user ID, full name, username, email, number of uploads, and current role. This list can be narrowed down by using the search bar.
