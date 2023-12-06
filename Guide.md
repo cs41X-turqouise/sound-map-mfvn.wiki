@@ -30,6 +30,7 @@ Bottom center provides the name for the map (and this is clickable to see the Ab
 ## Search (Kori)
 ## Logout (Thomas)
 ## Admin Panel (Ben)
+![Access guide](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/ae488c6b-e4d2-4ef2-b512-85e36762d961)
 #### 1. Admin Icon
 Denotes that the current user is an admin and has admin privileges, such as access to the admin panel.
 #### 2. Admin Panel Access
