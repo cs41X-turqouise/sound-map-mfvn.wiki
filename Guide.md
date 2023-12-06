@@ -30,6 +30,10 @@ Bottom center provides the name for the map (and this is clickable to see the Ab
 ## Search (Kori)
 ## Logout (Thomas)
 ## Admin Panel (Ben)
+#### 1. Admin Icon
+Denotes that the current user is an admin and has admin privileges, such as access to the admin panel.
+#### 2. Admin Panel Access
+Button that takes user to the admin panel. This option is only available to those who have the admin or super admin role.
 ### User List
 ### Upload List
 ### Mail
