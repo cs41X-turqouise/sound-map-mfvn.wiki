@@ -57,6 +57,24 @@ A list of all registered users for Sound Map for a Changing Landscape. Lists the
 Lists the user ID for the specific user. Click on this button to see more information about this specific user.
 #### 3. Search Bar
 Allows for searching for users based on their full name, username, email, number of uploads, and user role.
+### User Upload List
+![User Panel 2](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/f6cb1a4f-28ee-47c5-a229-64fe9b715209)
+#### 1. Uploaded Files Button
+Click this to go to the User Upload List (The current view).
+#### 2. Manage User Button
+Click this to go to the Manage User menu (Described in Manage User subsection).
+#### 3. Search Bar
+Allows to search this user's uploads by title, description, tags, and type.
+#### 4. Media Player
+Integrated tool that allows you to play the currently selected piece of media.
+#### 5. Upload List
+Lists all of the selected user's uploads, including their title, description, tags, file ID, upload date, file type, file name, file size, and upload location.
+#### 6. Play Button
+Click this to play this piece of media. Media playback can be controlled with the media player.
+#### 7. Edit Button
+Click this to edit this upload.
+#### 8. Delete Button
+Click this button to delete this piece of media from the sound map.
 ### Upload List
 ### Mail
 ## User Profile
