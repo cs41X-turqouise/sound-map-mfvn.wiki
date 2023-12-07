@@ -91,10 +91,26 @@ Click this button to ban this user. Banned users can still view the sound map an
 Click this button to delete the current user. This will completely remove their account.
 #### 7. Change Username Button
 Click this button to change the username for this user.
+### Upload Panel
+![Pending Uploads](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/26e8228f-6aa6-40b6-87b8-6c601a90d112)
+#### 1. Search Bar
+Allows you to search approved uploads by title, description, tags, and type.
+#### 2. Media Player
+Integrated tool that allows you to play the currently selected piece of media.
+#### 3. Upload List
+Lists all of the uploads that are currently approved and on the sound map. Shows the uploads, titles, descriptions, tags, types, locations, and uploaders.
+#### 4. Play Button
+Click this button to play this piece of media in the media player.
+#### 5. Edit Button
+Click this button to edit this upload.
+#### 6. Delete Button
+Click this button to delete this upload from the sound map.
+#### 7. Show/Hide Button
+Click this button to toggle if this upload is hidden or not. An eye means it is visible, a crossed out eye means it is hidden.
 ### Pending Uploads Panel
 ![Pending Uploads](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/2fe89da5-abc0-436b-b055-0f8923911e1a)
 #### 1. Search Bar
-Allows to search pending uploads by title, description, tags, and type.
+Allows you to search pending uploads by title, description, tags, and type.
 #### 2. Media Player
 Integrated tool that allows you to play the currently selected piece of media.
 #### 3. Pending Upload List
