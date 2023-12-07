@@ -1,5 +1,5 @@
 Guide: 
-# The Sound Map (Prestin)
+# The Sound Map
 
 ### The SoundMap Explained
 A Sound Map is a map that represents a given environment (the Tidewater region in this case) to allow users or artists to interact with the map by providing visual or audio markers (artifacts) to a set location on the map. The map is made to be interactive and gives the users an ability to preserve the artifacts tagged at a certain location to be played back for users at any time.
