@@ -75,23 +75,6 @@ Click this to play this piece of media. Media playback can be controlled with th
 Click this to edit this upload.
 #### 8. Delete Button
 Click this button to delete this piece of media from the sound map.
-### Upload List
-### Report Panel
-![Reports Panel](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/47a709a0-0ff8-401d-9787-b1c73baa47d6)
-#### 1. Report List
-Lists all of the reports that have been made, including the report ID, the user who reported the content, the reported artifact ID, the person who uploaded the reported artifact, and the date on which the report was made.
-#### 2. View Upload Button
-Click this button to open the user uploaded files list and go to the reported artifact
-#### 3. Delete Button
-Click this button to delete the artifact from the sound map
-#### 4. Uploaded Files List
-Shows a list of all the files the currently selected user has uploaded. For more information, see User Upload List.
-#### 5. Uploaded Files Button
-Click this button to see the user upload list for the currently selected user.
-#### 6. Manage User Button
-Click this button to see the manage user menu. For more information, see Manage User Menu.
-#### 7. Highlighted Upload
-The upload highlighted in blue is the reported artifact that shows the artifact selected when clicking the View Upload button.
 ### Manage User Menu
 ![Manage User Menu](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/4549dfe7-385e-49d1-b227-96babd171a5b)
 #### 1. Uploaded Files Button
@@ -108,6 +91,22 @@ Click this button to ban this user. Banned users can still view the sound map an
 Click this button to delete the current user. This will completely remove their account.
 #### 7. Change Username Button
 Click this button to change the username for this user.
+### Report Panel
+![Reports Panel](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/47a709a0-0ff8-401d-9787-b1c73baa47d6)
+#### 1. Report List
+Lists all of the reports that have been made, including the report ID, the user who reported the content, the reported artifact ID, the person who uploaded the reported artifact, and the date on which the report was made.
+#### 2. View Upload Button
+Click this button to open the user uploaded files list and go to the reported artifact
+#### 3. Delete Button
+Click this button to delete the artifact from the sound map
+#### 4. Uploaded Files List
+Shows a list of all the files the currently selected user has uploaded. For more information, see User Upload List.
+#### 5. Uploaded Files Button
+Click this button to see the user upload list for the currently selected user.
+#### 6. Manage User Button
+Click this button to see the manage user menu. For more information, see Manage User Menu.
+#### 7. Highlighted Upload
+The upload highlighted in blue is the reported artifact that shows the artifact selected when clicking the View Upload button.
 ### Mail
 ## User Profile
 ![ProfileDiagram](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/98424636/9f2b89da-edd0-4540-9324-0f9feadc061a)
