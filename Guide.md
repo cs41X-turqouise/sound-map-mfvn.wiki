@@ -92,6 +92,22 @@ Click this button to see the user upload list for the currently selected user.
 Click this button to see the manage user menu. For more information, see Manage User Menu.
 #### 7. Highlighted Upload
 The upload highlighted in blue is the reported artifact that shows the artifact selected when clicking the View Upload button.
+### Manage User Menu
+![Manage User Menu](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/4549dfe7-385e-49d1-b227-96babd171a5b)
+#### 1. Uploaded Files Button
+Click this button to view the list of uploads for the currently selected user. For more Information, see User Upload List.
+#### 2. Manage User Button
+Click this button to view the manage user menu (current view).
+#### 3. User Details
+Shows details about the currently selected user, including their full name, email address, role, ban status, number of uploads, and number of bookmarks.
+#### 4. Promote to Mod Button
+Click this button to promote this user to the moderator role.
+#### 5. Ban User Button
+Click this button to ban this user. Banned users can still view the sound map and uploaded artifacts, but they will be unable to upload artifacts or file reports.
+#### 6. Delete User Button
+Click this button to delete the current user. This will completely remove their account.
+#### 7. Change Username Button
+Click this button to change the username for this user.
 ### Mail
 ## User Profile
 ![ProfileDiagram](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/98424636/9f2b89da-edd0-4540-9324-0f9feadc061a)
