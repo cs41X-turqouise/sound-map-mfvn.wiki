@@ -64,7 +64,7 @@ Click this to go to the User Upload List (The current view).
 #### 2. Manage User Button
 Click this to go to the Manage User menu (Described in Manage User subsection).
 #### 3. Search Bar
-Allows to search this user's uploads by title, description, tags, and type.
+Allows you to search this user's uploads by title, description, tags, and type.
 #### 4. Media Player
 Integrated tool that allows you to play the currently selected piece of media.
 #### 5. Upload List
@@ -91,6 +91,26 @@ Click this button to ban this user. Banned users can still view the sound map an
 Click this button to delete the current user. This will completely remove their account.
 #### 7. Change Username Button
 Click this button to change the username for this user.
+### Pending Uploads Panel
+![Pending Uploads](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/2fe89da5-abc0-436b-b055-0f8923911e1a)
+#### 1. Search Bar
+Allows to search pending uploads by title, description, tags, and type.
+#### 2. Media Player
+Integrated tool that allows you to play the currently selected piece of media.
+#### 3. Pending Upload List
+Lists all of the uploads that are still pending approval. Shows the uploads, titles, descriptions, tags, types, locations, and uploaders.
+#### 4. Play Button
+Click this button to play this piece of media in the media player.
+#### 5. Edit Button
+Click this button to edit this upload.
+#### 6. Delete Button
+Click this button to delete this upload from the sound map.
+#### 7. Show/Hide Button
+Click this button to toggle if this upload is hidden or not. An eye means it is visible, a crossed out eye means it is hidden.
+#### 8. Disapprove Button
+Click this button to disapprove the upload and prevent it from being displayed on the sound map.
+#### 9. Approve Button
+Click this button to approve the upload and allow it to display on the sound map.
 ### Report Panel
 ![Reports Panel](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/47a709a0-0ff8-401d-9787-b1c73baa47d6)
 #### 1. Report List
