@@ -29,7 +29,7 @@ Bottom center provides the name for the map (and this is clickable to see the Ab
 ## Viewing an Artifact (Patrick)
 ## Search (Kori)
 ## Logout (Thomas)
-## Admin Panel (Ben)
+## Admin Panel
 ### How to Access
 ![Access guide](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/ae488c6b-e4d2-4ef2-b512-85e36762d961)
 #### 1. Admin Icon
@@ -144,6 +144,27 @@ Click this button to see the manage user menu. For more information, see Manage 
 #### 7. Highlighted Upload
 The upload highlighted in blue is the reported artifact that shows the artifact selected when clicking the View Upload button.
 ### Mail
+![mail panel](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/62624372-70f4-4e09-9989-929c3ec7603e)
+![mail panel 2](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/058cdb5b-469f-4a7b-b0ed-395f357332e0)
+
+#### 1. Search Bar
+Allows you to search inbox by title, sender, or date received.
+#### 2. Select All Button
+Click this button to select every message in the inbox. If all messages are already selected, click this button again to deselect all messages. A selected message is indicated by a check mark in its respective select button.
+#### 3. Refresh Button
+Click this button to refresh the inbox. This button only appears if no messages are selected.
+#### 4. Inbox
+A list of all of the messages you have received. Shows the sender, title, and send date of each message. Click on any message to open and read it. Read messages are shown in white while unread messages are shown in gray.
+#### 5. Delete Button
+Click this button to delete this message from your inbox.
+#### 6. Select Button
+Click this button to select this message. If it is already selected (denoted by a check mark inside the box), click this button again to deselect this message. Multiple messages can be selected at once.
+#### 7. Mark as Read
+Click this button to mark all selected messages as read. This button only appears if one or more messages are selected.
+#### 8. Mark as Unread
+Click this button to mark all selected messages as unread. This button only appears if one or more messages are selected.
+#### 9. Delete All Button
+Click this button to delete all selected messages. This button only appears if one or more messages are selected.
 ## User Profile
 ![ProfileDiagram](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/98424636/9f2b89da-edd0-4540-9324-0f9feadc061a)
 ### 1. Media Player
