@@ -64,14 +64,16 @@ To view artifacts on the Sound Map, users can follow these steps:
    - **Image Carousel**: If there are multiple images, users can click the left and right arrows on the sides of the image to rotate through the image carousel and view all associated images.
 
 ## Search
-### Navigating to Search: Click on the search icon in the upper left-hand corner.
+#### Navigating to Search: 
+Click on the search icon in the upper left-hand corner.
+
 ![Search Bar](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/98424636/813c826f-b236-4f80-a36f-0aeb4e1694c2)
 #### 1. Title Search
 How to specifically search by title.
-Example: "title: Example title" or using title filters.
+Example: "Title: Example title".
 #### 2. Creator Search
 Steps to find content by a specific creator or author.
-Example: "creator: John Doe".
+Example: Creator: "John Doe".
 #### 3. Description Search
 Tips for searching based on content descriptions.
 Example: Using keywords from the content description you want to find.
