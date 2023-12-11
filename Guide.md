@@ -34,7 +34,7 @@ Once signed in, users can upload artifacts to the Sound Map by following these s
 2. **Open the Upload Modal**: Click the upload button, located under the latitude and longitude display in the top right corner, to open the upload modal.
 
 3. **Fill in the Upload Fields**:
-   - **Title, Description, Tags**: Enter the title, description, and tags for the artifact. Tags are added one at a time and can be separated with spaces.
+   - **Title, Description, Tags**: Enter the title, description, and tags for the artifact. *Tags are added one at a time and can be separated with spaces.*
    - **Latitude and Longitude**: These fields are automatically filled based on the selected location and cannot be edited within the modal. To change these, close the modal and select a new location on the map.
    
 4. **Select Media Files**:
@@ -47,8 +47,28 @@ Once signed in, users can upload artifacts to the Sound Map by following these s
 
 This process ensures that users can easily contribute meaningful content to the Sound Map, enriching the interactive experience for all users.
 
+## Viewing an Artifact on the Sound Map
 
-## Viewing an Artifact (Patrick)
+To view artifacts on the Sound Map, users can follow these steps:
+
+1. **Select Location on the Map**: Click on the map at the location where you are interested in viewing uploads. The top right corner will display the 'Show Panel' and 'Upload Modal' with the latitude and longitude of the clicked location. There is also an 'X' to close this modal if desired.
+
+2. **Open the Show Panel**: Click the 'Show Panel' button located in the modal in the top right corner. This action will open a side panel on the left.
+
+3. **Navigating Through Uploads**: 
+   - The side panel displays upload per page to fit the screen with page numbers at the bottom, allowing users to navigate to different pages or move forward and backward through the pages.
+   - The location of each upload is determined by its distance from the point where you clicked. You can click anywhere on the map with the side panel open to change your latitude and longitude in the upper right modal, which will resort the uploads based on proximity to the new location.
+
+4. **Interacting with Uploads**: Each upload has three buttons:
+   - **Flag Button**: Located in the upper left, hovering over this button shows 'Report', allowing users to report any copyright or other issues with the post for admin review.
+   - **Bookmark Icon**: Next to the flag, hovering shows 'Add Bookmark'. Clicking this adds the upload to the user's bookmarks, viewable in their user profile.
+   - **Play Button**: Clicking the play button will relocate the map to the location of the upload. The pin pops up with information, and a media player appears where the play button was. Users can pause, play, and adjust the volume as needed.
+   - **Upload Information**: Each upload area in the side panel contains the latitude and longitude data, the distance from your current position, the upload date, the uploader's username, a description of the upload, and associated tags.
+   - **Image Carousel**: If there are multiple images, users can click the left and right arrows on the sides of the image to rotate through the image carousel and view all associated images.
+
+
+This interactive and detailed approach allows users to explore and engage with the diverse range of audio-visual artifacts available on the Sound Map.
+
 ## Search (Kori)
 ## Logout (Thomas)
 ## Admin Panel
