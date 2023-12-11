@@ -66,7 +66,9 @@ To view artifacts on the Sound Map, users can follow these steps:
 
 
 ## Search (Kori)
-## Logout (Thomas)
+## Logout
+Once signed in, logging out is as simple as left clicking the `USER MENU` widget, then left clicking the `Logout` button.
+
 ## Admin Panel
 ### How to Access
 ![Access guide](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/123480563/218e3f90-307d-47fc-adb6-3b37d617a1a5)
