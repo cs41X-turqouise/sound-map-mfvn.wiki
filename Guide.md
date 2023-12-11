@@ -25,7 +25,29 @@ GitHub Link Icon (bottom right)
 
 Bottom center provides the name for the map (and this is clickable to see the About-Page)
 
-## Uploading an Artifact (Patrick)
+## Uploading an Artifact on the Sound Map
+
+Once signed in, users can upload artifacts to the Sound Map by following these steps:
+
+1. **Select Location on the Map**: Click anywhere on the map to capture the latitude and longitude of that point, which will be displayed in the top right-hand corner of the screen. To change the location, simply click on a different area of the map.
+
+2. **Open the Upload Modal**: Click the upload button, located under the latitude and longitude display in the top right corner, to open the upload modal.
+
+3. **Fill in the Upload Fields**:
+   - **Title, Description, Tags**: Enter the title, description, and tags for the artifact. Tags are added one at a time and can be separated with spaces.
+   - **Latitude and Longitude**: These fields are automatically filled based on the selected location and cannot be edited within the modal. To change these, close the modal and select a new location on the map.
+   
+4. **Select Media Files**:
+   - **Sound File**: A sound file is mandatory for the upload. The submission will not proceed without it.
+   - **Images (Optional)**: Users can also choose to upload one or more images along with the sound file.
+
+5. **Submit the Upload**: After completing all fields and selecting the media file(s), click the 'Submit' button to complete the upload process.
+
+6. **Post-Submission**: Once submitted, the user will be redirected to the home page. The uploaded file(s) can be viewed in the user's profile but will not be visible on the map until approved by a moderator or admin. 
+
+This process ensures that users can easily contribute meaningful content to the Sound Map, enriching the interactive experience for all users.
+
+
 ## Viewing an Artifact (Patrick)
 ## Search (Kori)
 ## Logout (Thomas)
