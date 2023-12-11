@@ -1,4 +1,3 @@
-Guide: 
 # The Sound Map
 
 ### The SoundMap Explained
