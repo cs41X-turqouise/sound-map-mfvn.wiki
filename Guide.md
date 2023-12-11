@@ -45,8 +45,6 @@ Once signed in, users can upload artifacts to the Sound Map by following these s
 
 6. **Post-Submission**: Once submitted, the user will be redirected to the home page. The uploaded file(s) can be viewed in the user's profile but will not be visible on the map until approved by a moderator or admin. 
 
-This process ensures that users can easily contribute meaningful content to the Sound Map, enriching the interactive experience for all users.
-
 ## Viewing an Artifact on the Sound Map
 
 To view artifacts on the Sound Map, users can follow these steps:
@@ -67,7 +65,6 @@ To view artifacts on the Sound Map, users can follow these steps:
    - **Image Carousel**: If there are multiple images, users can click the left and right arrows on the sides of the image to rotate through the image carousel and view all associated images.
 
 
-This interactive and detailed approach allows users to explore and engage with the diverse range of audio-visual artifacts available on the Sound Map.
 
 ## Search (Kori)
 ## Logout (Thomas)
