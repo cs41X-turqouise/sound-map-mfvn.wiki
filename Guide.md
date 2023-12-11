@@ -66,6 +66,20 @@ To view artifacts on the Sound Map, users can follow these steps:
 ## Search
 
 ![Search Bar](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/98424636/813c826f-b236-4f80-a36f-0aeb4e1694c2)
+#### 1. Title Search
+How to specifically search by title.
+Example: "title: Example title" or using title filters.
+#### 2. Creator Search
+Steps to find content by a specific creator or author.
+Example: "creator: John Doe".
+#### 3. Description Search
+Tips for searching based on content descriptions.
+Example: Using keywords from the content description you want to find.
+#### 4.Tags Search
+How to utilize tags or categories for a more focused search.
+Example: Type a specific tags correlated with an upload .
+#### 5.Date Range Selection 
+Setting a date range can be done using the calendar tool to click the specified date or manually typing the desired date.
 
 ## Logout
 Once signed in, logging out is as simple as left clicking the `USER MENU` widget, then left clicking the `Logout` button.
