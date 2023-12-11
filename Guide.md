@@ -63,9 +63,10 @@ To view artifacts on the Sound Map, users can follow these steps:
    - **Upload Information**: Each upload area in the side panel contains the latitude and longitude data, the distance from your current position, the upload date, the uploader's username, a description of the upload, and associated tags.
    - **Image Carousel**: If there are multiple images, users can click the left and right arrows on the sides of the image to rotate through the image carousel and view all associated images.
 
+## Search
 
+![Search Bar](https://github.com/cs41X-turqouise/sound-map-mfvn/assets/98424636/813c826f-b236-4f80-a36f-0aeb4e1694c2)
 
-## Search (Kori)
 ## Logout
 Once signed in, logging out is as simple as left clicking the `USER MENU` widget, then left clicking the `Logout` button.
 
